@@ -1,0 +1,6 @@
+title = "Speedrun QoL"
+version = "1.0.0"
+slug = "speedrun_qol"
+content_kind = "plugin"
+mod_type = "plugin"
+plugin_dll = "speedrun_qol.dll"

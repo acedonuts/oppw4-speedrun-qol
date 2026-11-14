@@ -1,0 +1,4 @@
+[plugin]
+id = "speedrun_qol"
+version = "1.0.0"
+entry = "speedrun_qol.dll"
